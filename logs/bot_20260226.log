@@ -1,0 +1,18 @@
+2026-02-26 20:27:54 | WARNING  | QuantumBot           | data_feed.py not found — running in DEMO mode with synthetic data.
+2026-02-26 20:27:54 | INFO     | QuantumBot           | [Optimizer] State loaded from disk.
+2026-02-26 20:27:54 | INFO     | QuantumBot           | ============================================================
+2026-02-26 20:27:54 | INFO     | QuantumBot           |   QUANTUM ALPHA BOT Starting | 📄 PAPER
+2026-02-26 20:27:54 | INFO     | QuantumBot           | ============================================================
+2026-02-26 20:27:54 | INFO     | QuantumBot           | [SelfHealer] Health monitor started.
+2026-02-26 20:27:54 | INFO     | QuantumBot           | Daily state reset.
+2026-02-26 20:27:54 | INFO     | QuantumBot           | Fetching global markets...
+2026-02-26 20:28:09 | INFO     | QuantumBot           | Global markets refreshed | Sentiment: -0.04
+2026-02-26 20:28:09 | INFO     | QuantumBot           | Expected gap: FLAT OPEN
+2026-02-26 20:28:09 | INFO     | QuantumBot           | Running HMM regime detection...
+2026-02-26 20:28:10 | WARNING  | QuantumBot           | hmmlearn not installed � using rule-based fallback.
+2026-02-26 20:28:10 | INFO     | QuantumBot           | Regime change: SIDEWAYS → BEAR (75%)
+2026-02-26 20:28:11 | INFO     | QuantumBot           | Seeding today's candles from Angel One...
+2026-02-26 20:28:13 | INFO     | QuantumBot           | Strategy weights: {'ORB_BREAKOUT': 0.2, 'MOMENTUM': 0.3, 'VWAP_REVERSAL': 0.2, 'QUANT_FACTOR': 0.2, 'MEAN_REVERSION': 0.1}
+2026-02-26 20:28:13 | INFO     | QuantumBot           | Waiting for market open (9:15 AM)...
+2026-02-26 20:28:13 | INFO     | QuantumBot           | Scheduler running. Press Ctrl+C to stop.
+2026-02-26 20:29:37 | INFO     | QuantumBot           | Stopped by user.

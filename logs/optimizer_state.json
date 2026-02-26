@@ -1,0 +1,40 @@
+{
+  "best_params": {
+    "rsi_oversold": 25,
+    "rsi_overbought": 65,
+    "atr_mult_sl": 1.0,
+    "volume_thresh": 1.5,
+    "macd_hist_min": 0.0,
+    "min_score": 6
+  },
+  "strategy_winrates": {
+    "VWAP_REVERSAL|SIDEWAYS": {
+      "win_rate": 0.745,
+      "avg_pnl": 35951.47,
+      "sharpe": 8.97,
+      "n_trades": 687
+    }
+  },
+  "last_optimized": "2026-02-23T15:25:13.331334",
+  "history": [
+    {
+      "date": "2026-02-23T15:25:13.331382",
+      "trades": 687,
+      "weights": {
+        "ORB_BREAKOUT": 0.05,
+        "MOMENTUM": 0.05,
+        "VWAP_REVERSAL": 0.918,
+        "QUANT_FACTOR": 0.05,
+        "MEAN_REVERSION": 0.05
+      },
+      "params": {
+        "rsi_oversold": 25,
+        "rsi_overbought": 65,
+        "atr_mult_sl": 1.0,
+        "volume_thresh": 1.5,
+        "macd_hist_min": 0.0,
+        "min_score": 6
+      }
+    }
+  ]
+}

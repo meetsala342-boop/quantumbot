@@ -1,0 +1,11 @@
+import re  
+print("")  
+print("QUANTUM BOT SETUP")  
+print("=================")  
+api=input("1. Angel One API Key: ")  
+cid=input("2. Client ID: ")  
+mpin=input("3. MPIN: ")  
+totp=input("4. TOTP Secret: ")  
+ttoken=input("5. Telegram Token: ")  
+tchat=input("6. Telegram Chat ID: ")  
+txt=open("config.py",encoding="utf-8").read()  
